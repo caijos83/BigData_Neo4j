@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinéGraph — Film</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-nav">
+            <a href="/" class="back-link">← CinéGraph</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="movieDetail" class="movie-detail">
+            <div class="loading">Chargement…</div>
+        </section>
+
+        <section id="recommendationsSection" class="recommendations hidden">
+            <h2 class="section-title">Films similaires</h2>
+            <div id="recommendationsGrid" class="movie-grid"></div>
+        </section>
+    </main>
+
+    <script type="module" src="js/movie.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinéGraph — Recommandations de films</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">CinéGraph</h1>
+            <p class="tagline">Découvrez vos prochains films préférés</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="search-section">
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Rechercher un film…" class="search-input">
+                <button id="searchBtn" class="btn btn-primary">Rechercher</button>
+            </div>
+            <div class="filters">
+                <div class="genre-multi-select" id="genreMultiSelect">
+                    <button type="button" class="btn btn-secondary genre-trigger" id="genreTrigger">
+                        Genres ▾
+                    </button>
+                    <div class="genre-dropdown hidden" id="genreDropdown">
+                        <div class="genre-dropdown-header">
+                            <span>Filtrer par genre</span>
+                            <button type="button" id="genreClear" class="genre-clear">Effacer</button>
+                        </div>
+                        <div id="genreOptions" class="genre-options"></div>
+                    </div>
+                </div>
+
+                <select id="ratingFilter" class="select-genre">
+                    <option value="0">Toutes les notes</option>
+                    <option value="5">★ 5+</option>
+                    <option value="6">★ 6+</option>
+                    <option value="7">★ 7+</option>
+                    <option value="8">★ 8+</option>
+                    <option value="9">★ 9+</option>
+                </select>
+
+                <button id="loadDataBtn" class="btn btn-secondary">Charger les données Neo4j</button>
+            </div>
+        </section>
+
+        <div id="status" class="status-message hidden"></div>
+
+        <section class="results-section">
+            <div id="movieGrid" class="movie-grid"></div>
+            <div id="pagination" class="pagination hidden">
+                <button id="prevPage" class="btn btn-outline">← Précédent</button>
+                <span id="pageInfo" class="page-info"></span>
+                <button id="nextPage" class="btn btn-outline">Suivant →</button>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
